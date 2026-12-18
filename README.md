@@ -17,3 +17,13 @@ Hosting guests or working a long day? Cold drinks going warm means constant trip
 - [Owala FreeSip](https://link.amazon/B08F6nmiU) #ad
 
 As an Amazon Associate I earn from qualifying purchases. Follow Everyday Smart Finds for one practical find every day.
+
+
+## Free Mini Profit Sheet + All 7 Trackers Bundle $39
+
+#ad — my product
+
+- FREE Mini Seller Profit Sheet 🎁 See your true profit after fees, shipping, and ads: https://payhip.com/b/b0BXJ
+- All 7 Trackers Bundle — $39: https://payhip.com/b/K2nMr
+
+Comment BUNDLE if you want the complete set, or FREE if you are starting with the free sheet.
